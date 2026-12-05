@@ -17,7 +17,7 @@ Acest depozitoriu conține lucrările de laborator 4–11 la cursul DAM. Pentru 
 | 9 | Notificări locale programate | [video](./videos/lab09.mp4) | [Snack](https://snack.expo.dev/@elana1/lab9_notificari_locale_programate) | [lab09](./lab09) |
 | 10 | Refactorizare cu Context API | [video](./videos/lab10.webm) | [Snack](https://snack.expo.dev/@elana1/lab10_refactorizarea_context_api) | [lab10](./lab10) |
 | 11 | EAS Build: APK instalabil | [video](./videos/lab11.webm) | [Snack](https://snack.expo.dev/@elana1/e15e18) | [lab11](./lab11) |
-
+| Final | EcoSwap: schimb, donație și împrumut de obiecte, cu estimarea CO₂ evitat | [video](videos/proiectfinal.mp4) | [Snack](https://snack.expo.dev/@elana1/45f75e) | [proiect-final](proiect-final) |
 ---
 
 ## Laborator 4 — Consum API public (DummyJSON)

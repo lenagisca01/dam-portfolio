@@ -75,7 +75,7 @@ EcoSwap este o aplicație mobilă React Native (Expo) dedicată economiei circul
 
 **Tehnologii:** React Native, Expo Snack, componente separate pe foldere (`components`, `screens`, `data`).
 
-**Cod sursă:** folderul [proiectfinal](proiectfinal) și arhiva în [archives](archives).
+**Cod sursă:** folderul [proiect-final](proiect-final) și arhiva în [archives](archives).
 
 
 

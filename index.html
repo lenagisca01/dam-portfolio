@@ -84,7 +84,7 @@
 <header class="wrap hero" id="about">
   <span class="tag">Dezvoltarea aplicațiilor mobile</span>
   <h1>Portofoliu de laboratoare</h1>
-  <p>Opt aplicații React Native / Expo: de la consumul unui API public până la un APK instalabil. Fiecare proiect are video de demonstrație, link Snack și cod sursă.</p>
+  <p>Opt laboratoare și un proiect final în React Native / Expo: de la consumul unui API public până la o aplicație completă pentru economia circulară. Fiecare lucrare are video de demonstrație, link Snack și cod sursă.</p>
   <div class="stack">
     <span>React Native</span><span>Expo</span><span>React Navigation</span>
     <span>AsyncStorage</span><span>SecureStore</span><span>Context API</span><span>EAS Build</span>
@@ -92,7 +92,7 @@
 </header>
 
 <main class="wrap" id="labs">
-  <h2 class="section">Laboratoare</h2>
+  <h2 class="section">Laboratoare și proiect final</h2>
   <div class="grid" id="grid"></div>
 </main>
 
@@ -135,7 +135,11 @@ const LABS = [
     desc:"Proiect „Informații despre build”: profil preview în eas.json care produce APK instalabil, variabile EXPO_PUBLIC_* pe profil, autoIncrement, diagnosticare cu expo-doctor și expo export, gestionarea cheilor de semnare.",
     tags:["Build","EAS"],
     snack:"https://snack.expo.dev/@elana1/e15e18", video:"videos/lab11.webm", code:"lab11", zip:"archives/lab11.zip.zip",
-    extra:{ label:"Build / APK", url:"" } }
+    extra:{ label:"Build / APK", url:"" } },
+  { n:"★", label:"Proiect final", title:"EcoSwap: schimb, donație și împrumut de obiecte",
+    desc:"Aplicație React Native (Expo) pentru economia circulară: listă de obiecte cu căutare și filtre după categorie și tip (schimb, donație, împrumut), ecran de detalii, adăugare și ștergere de obiecte, secțiunea „Ale mele” și ecranul „Impact” cu CO₂ evitat, nivel de progres și echivalențe. Codul este organizat pe foldere: components, screens, data.",
+    tags:["Expo","State","Componente"],
+    snack:"", video:"", code:"proiect-final", zip:"archives/proiect-final.zip" }
 ];
 /* ============================================================ */
 
@@ -156,7 +160,7 @@ function render(tag){
     <article class="card">
       ${media(l)}
       <div class="body">
-        <h3>Lab ${l.n} · ${l.title}</h3>
+        <h3>${l.label || 'Lab ' + l.n} · ${l.title}</h3>
         <p>${l.desc}</p>
         <div class="chips">${l.tags.map(t=>`<span>${t}</span>`).join('')}</div>
         <div class="links">

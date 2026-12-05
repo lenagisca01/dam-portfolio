@@ -59,7 +59,23 @@ Refactorizare fără schimbarea comportamentului: `AuthContext`, `NotesContext` 
 Proiect „Informații despre build”, profil `preview` în `eas.json` care produce APK, variabile `EXPO_PUBLIC_*` pe profil, `autoIncrement`, diagnosticare cu `expo-doctor` / `expo export`, gestionarea cheilor de semnare.
 **Concepte:** EAS Build, APK vs AAB, versionare, variabile de mediu.
 - Video: [lab11.webm](./videos/lab11.webm) · Snack: [link](https://snack.expo.dev/@elana1/e15e18) · APK: [link](APK_LAB11) · Cod: [lab11/](./lab11)
+| Final | EcoSwap: schimb, donație și împrumut de obiecte, cu estimarea CO₂ evitat | [video](videos/proiectfinal.mp4) | [Snack]([https://snack.expo.dev/@elana1/45f75e](https://snack.expo.dev/@elana1/45f75e)) | [proiectfinal](proiectfinal) |
+## Proiect final — EcoSwap
 
+EcoSwap este o aplicație mobilă React Native (Expo) dedicată economiei circulare. Utilizatorii pot schimba, dona sau împrumuta obiecte (cărți, electronice, haine, rechizite, obiecte pentru casă), iar aplicația estimează cantitatea de CO₂ evitată prin reutilizare.
+
+**Funcționalități**
+- listă de obiecte cu căutare după nume sau oraș și filtre după categorie și tip (schimb, donație, împrumut);
+- ecran de detalii cu descriere și acțiune potrivită tipului de ofertă;
+- adăugarea și ștergerea propriilor obiecte;
+- secțiunea „Ale mele”: solicitările și obiectele proprii;
+- ecranul „Impact”: CO₂ evitat, nivel de progres, echivalențe (km parcurși cu mașina, luni de absorbție a unui copac) și repartizare pe categorii.
+
+**Estimarea CO₂:** valoare orientativă pe categorie de obiect, înmulțită cu un coeficient pentru tipul ofertei (împrumutul se numără la jumătate). Valorile sunt aproximative.
+
+**Tehnologii:** React Native, Expo Snack, componente separate pe foldere (`components`, `screens`, `data`).
+
+**Cod sursă:** folderul [proiectfinal](proiectfinal) și arhiva în [archives](archives).
 
 
 
